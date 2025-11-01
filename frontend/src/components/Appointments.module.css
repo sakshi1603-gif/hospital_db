@@ -1,0 +1,119 @@
+/* Appointments.module.css */
+
+.container {
+  padding: 20px;
+  background: linear-gradient(to bottom right, #f3fbff, #ffffff);
+  min-height: 100vh;
+  border-radius: 8px;
+}
+
+.heading {
+  text-align: center;
+  color: #226a77;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+/* Table area */
+.tableWrapper {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 22px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  background: #d7eef6;
+  color: #0b4957;
+  padding: 10px;
+  text-align: left;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #eceff1;
+  vertical-align: middle;
+}
+
+.table tr:hover {
+  background-color: #f6fbfd;
+}
+
+.noData {
+  text-align: center;
+  padding: 18px;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+/* Action buttons */
+.editBtn,
+.deleteBtn {
+  margin-right: 8px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 13px;
+}
+
+.editBtn {
+  background-color: #2e9f88; /* green-ish */
+}
+
+.deleteBtn {
+  background-color: #e74c3c; /* red */
+}
+
+/* Form */
+.form {
+  margin-top: 10px;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form h3 {
+  margin: 0;
+  color: #274747;
+  font-size: 18px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border: 1px solid #cfd8dc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Submit (Book/Update) button */
+.submitBtn {
+  background-color: #0b87a6;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.submitBtn:hover {
+  background-color: #0a6f86;
+}

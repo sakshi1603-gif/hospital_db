@@ -1,0 +1,56 @@
+.dashboard {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f0f7ff, #e8f0fe);
+  text-align: center;
+}
+
+.title {
+  color: #1565c0;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card {
+  width: 220px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  color: white;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.patients {
+  background-color: #42a5f5;
+}
+
+.doctors {
+  background-color: #66bb6a;
+}
+
+.appointments {
+  background-color: #ffb74d;
+}
